@@ -2,7 +2,7 @@
 
 Un tableau de bord Windows pour préparer une session Valorant ou Counter-Strike, observer le PC et comparer les résultats.
 
-**[Télécharger MouarganiTools.exe](dist/MouarganiTools.exe)** · [Présentation](docs/index.html) · Licence MIT
+**[Télécharger MouarganiTools.exe](dist/MouarganiTools.exe)** · [Présentation](https://ouargani.github.io/mouargani-tools/) · Licence MIT
 
 ## L'expérience
 
